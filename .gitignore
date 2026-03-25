@@ -148,9 +148,6 @@ cython_debug/
 2026-02-17-automating-aitw/*.png
 2026-02-17-automating-aitw/src/thumbnail_creation/output/*
 
-# Chomp artifacts
-chomp/
-
 # Dolt database files (added by bd init)
 .dolt/
 *.db
